@@ -5,6 +5,7 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 rules_dir="$repo_root/rules"
 
 expected_files=(
+  Custom_Direct.list
   Extra_CN_3.list
   Extra_Crypto.list
   Extra_AI.list

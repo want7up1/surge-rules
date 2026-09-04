@@ -1,14 +1,15 @@
 # surge-rules
 
-个人维护的 Surge 规则集。仓库初始内容来自本机 Surge 已成功缓存的 7 份机场规则，现已按用途合并为 5 份并由本仓库独立维护，不再依赖原机场地址。
+个人维护的 Surge 规则集。仓库初始内容来自本机 Surge 已成功缓存的 7 份机场规则，现已按用途合并并加入个人自定义规则，由本仓库独立维护，不再依赖原机场地址。
 
 ## 规则集
 
 | 文件 | 策略用途 | 当前有效规则数 | 原始来源 |
 | --- | --- | ---: | --- |
+| `Custom_Direct.list` | 强制 Direct（个人域名及 Typeless） | 9 | 个人维护 |
 | `Extra_CN_3.list` | Direct | 14 | `nexitallyy/ProxyRules` |
 | `Extra_Crypto.list` | Proxies | 271 | `nexitallyy/ProxyRules` |
-| `Extra_AI.list` | AI | 64 | `nexitallyy/ProxyRules` |
+| `Extra_AI.list` | AI（含 Codex 及 OpenRouter） | 66 | `nexitallyy/ProxyRules`、个人维护 |
 | `Extra_Proxies.list` | Proxies（含 Disney+） | 16 | `nexitallyy/ProxyRules`、`naiixi.com` |
 | `Extra_CN.list` | Direct（腾讯补充及中国列表） | 3951 | `naiixi.com`、`blackmatrix7` |
 
@@ -18,6 +19,7 @@
 
 - `DisneyPlus.list` 已合入 `Extra_Proxies.list`。
 - `Extra_CN_2.list` 已合入 `Extra_CN.list`。
+- 原配置中的 9 条强制直连规则已迁入 `Custom_Direct.list`，Codex 和 OpenRouter 规则已迁入 `Extra_AI.list`。
 - 合并及维护过程中只删除同一文件内完全相同的规则，保留首次出现的位置；不同策略文件之间的重复项仍保留，用于维持原有优先级和兜底行为。
 
 ## Surge 地址

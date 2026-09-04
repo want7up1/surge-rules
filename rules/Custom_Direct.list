@@ -1,0 +1,12 @@
+# Personal domains
+DOMAIN-SUFFIX,want7up.cn
+DOMAIN-SUFFIX,want7up.me
+DOMAIN-SUFFIX,want7up.com
+
+# Typeless application and dependencies
+PROCESS-NAME,"/Applications/Typeless.app/Contents/Frameworks/Typeless Helper.app/Contents/MacOS/Typeless Helper"
+DOMAIN-SUFFIX,typeless.com
+DOMAIN-SUFFIX,typeless-static.com
+DOMAIN-SUFFIX,modal.com
+DOMAIN-SUFFIX,s3-accelerate.amazonaws.com
+DOMAIN-SUFFIX,r2.cloudflarestorage.com

@@ -78,3 +78,7 @@ DOMAIN-SUFFIX,chorus.sh
 # Grok
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grok.com
+
+# Personal AI routing
+PROCESS-NAME,/Applications/Codex.app/Contents/Resources/codex
+DOMAIN-SUFFIX,openrouter.ai
