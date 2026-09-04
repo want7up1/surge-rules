@@ -9,9 +9,7 @@ expected_files=(
   Extra_Crypto.list
   Extra_AI.list
   Extra_Proxies.list
-  DisneyPlus.list
   Extra_CN.list
-  Extra_CN_2.list
 )
 
 allowed_types='^(DOMAIN|DOMAIN-SUFFIX|DOMAIN-KEYWORD|IP-CIDR|IP-CIDR6|IP-ASN|PROCESS-NAME)$'
@@ -31,6 +29,11 @@ for name in "${expected_files[@]}"; do
         line = $0
         gsub(/^[[:space:]]+|[[:space:]]+$/, "", line)
         if (line == "" || line ~ /^#/) next
+
+        if (seen[line]++) {
+          printf "ERROR: %s:%d duplicate rule: %s\n", file_name, NR, line > "/dev/stderr"
+          exit 1
+        }
 
         type = $1
         gsub(/^[[:space:]]+|[[:space:]]+$/, "", type)

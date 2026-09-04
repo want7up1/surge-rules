@@ -1,20 +1,24 @@
 # surge-rules
 
-个人维护的 Surge 规则集。仓库初始内容来自本机 Surge 已成功缓存的 7 份机场规则，后续由本仓库独立维护，不再依赖原机场地址。
+个人维护的 Surge 规则集。仓库初始内容来自本机 Surge 已成功缓存的 7 份机场规则，现已按用途合并为 5 份并由本仓库独立维护，不再依赖原机场地址。
 
 ## 规则集
 
-| 文件 | 策略用途 | 初始有效规则数 | 原始来源 |
+| 文件 | 策略用途 | 当前有效规则数 | 原始来源 |
 | --- | --- | ---: | --- |
 | `Extra_CN_3.list` | Direct | 14 | `nexitallyy/ProxyRules` |
 | `Extra_Crypto.list` | Proxies | 271 | `nexitallyy/ProxyRules` |
-| `Extra_AI.list` | AI | 67 | `nexitallyy/ProxyRules` |
-| `Extra_Proxies.list` | Proxies | 8 | `nexitallyy/ProxyRules` |
-| `DisneyPlus.list` | Proxies | 9 | `naiixi.com` |
-| `Extra_CN.list` | Direct | 505 | `naiixi.com` |
-| `Extra_CN_2.list` | Direct | 3719 | `naiixi.com` |
+| `Extra_AI.list` | AI | 64 | `nexitallyy/ProxyRules` |
+| `Extra_Proxies.list` | Proxies（含 Disney+） | 16 | `nexitallyy/ProxyRules`、`naiixi.com` |
+| `Extra_CN.list` | Direct（腾讯补充及中国列表） | 3951 | `naiixi.com`、`blackmatrix7` |
 
 初始快照完整保留缓存内容和文件内注释。原始来源的版权与许可归各自维护者；本仓库没有替原作者追加许可声明。
+
+## 合并说明
+
+- `DisneyPlus.list` 已合入 `Extra_Proxies.list`。
+- `Extra_CN_2.list` 已合入 `Extra_CN.list`。
+- 合并及维护过程中只删除同一文件内完全相同的规则，保留首次出现的位置；不同策略文件之间的重复项仍保留，用于维持原有优先级和兜底行为。
 
 ## Surge 地址
 
@@ -38,4 +42,4 @@ RULE-SET,https://raw.githubusercontent.com/want7up1/surge-rules/main/rules/Extra
 ./scripts/validate.sh
 ```
 
-校验内容包括文件完整性、有效规则数量、规则类型、字段格式，以及禁止在远程规则集中使用 `FINAL`/`MATCH`。
+校验内容包括文件完整性、有效规则数量、文件内重复规则、规则类型、字段格式，以及禁止在远程规则集中使用 `FINAL`/`MATCH`。
