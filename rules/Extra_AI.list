@@ -79,6 +79,13 @@ DOMAIN-SUFFIX,chorus.sh
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grok.com
 
+# Meta Muse
+PROCESS-NAME,/Applications/Muse.app/
+DOMAIN-SUFFIX,muse.ai
+DOMAIN,hatch-api.meta.ai
+DOMAIN,hatch.metaaivm.com
+DOMAIN,genai-hatch-realtime.facebook.com
+
 # Personal AI routing
 PROCESS-NAME,/Applications/Codex.app/Contents/Resources/codex
 DOMAIN-SUFFIX,openrouter.ai
