@@ -1,0 +1,17 @@
+# FANZA
+DOMAIN-SUFFIX,fanza.jp
+DOMAIN-SUFFIX,dmm.co.jp
+DOMAIN-SUFFIX,fanza.com
+DOMAIN-SUFFIX,fanza.co.jp
+DOMAIN-SUFFIX,dmmrex.com
+
+# DMM 共享的登录、支付、图片和接口
+DOMAIN-SUFFIX,accounts.dmm.com
+DOMAIN-SUFFIX,payment.dmm.com
+DOMAIN-SUFFIX,point.dmm.com
+DOMAIN-SUFFIX,pics.dmm.com
+DOMAIN-SUFFIX,i3.dmm.com
+DOMAIN-SUFFIX,api.dmm.com
+DOMAIN-SUFFIX,dmmapis.com
+DOMAIN-SUFFIX,dmm-aias.com
+DOMAIN-SUFFIX,dmm-extension.com
