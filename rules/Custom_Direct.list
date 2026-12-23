@@ -2,7 +2,3 @@
 DOMAIN-SUFFIX,want7up.cn
 DOMAIN-SUFFIX,want7up.me
 DOMAIN-SUFFIX,want7up.com
-
-# Typeless application and dependencies
-DOMAIN-SUFFIX,typeless.com
-DOMAIN-SUFFIX,typeless-static.com

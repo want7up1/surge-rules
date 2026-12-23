@@ -30,3 +30,7 @@ DOMAIN-SUFFIX,recognizeapp.com
 
 # Modal
 DOMAIN-SUFFIX,modal.com
+
+# Typeless
+DOMAIN-SUFFIX,typeless.com
+DOMAIN-SUFFIX,typeless-static.com
