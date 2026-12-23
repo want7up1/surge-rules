@@ -1,42 +1,29 @@
 # surge-rules
 
-个人维护的 Surge 规则集。仓库初始内容来自本机 Surge 已成功缓存的 7 份机场规则，现已按用途合并并加入个人自定义规则，由本仓库独立维护，不再依赖原机场地址。
+个人维护的 **Surge / Surfboard / Mihomo（`classical` / `text`）三端通用规则源**。
+
+所有规则均通过 CI 严格校验，**仅允许 5 种三端原生通用类型**：`DOMAIN`、`DOMAIN-SUFFIX`、`DOMAIN-KEYWORD`、`IP-CIDR`、`IP-CIDR6`（所有 IP 规则强制 `no-resolve`，禁止 `PROCESS-NAME`、`IP-ASN`、`USER-AGENT`、`URL-REGEX`、`FINAL`/`MATCH` 以及跨文件重复）。
 
 ## 规则集
 
-| 文件 | 策略用途 | 当前有效规则数 | 原始来源 |
+| 文件 | 策略用途 | 当前有效规则数 | 说明 |
 | --- | --- | ---: | --- |
-| `Custom_Direct.list` | 强制 Direct（个人域名） | 3 | 个人维护 |
-| `Custom_US.list` | 美国节点（JavDB，需在 Surge 配置中绑定美国策略或节点） | 1 | 个人维护 |
-| `Custom_JP.list` | 强制日本（FANZA 与相关服务） | 14 | 个人维护 |
-| `Extra_CN_3.list` | Direct | 13 | `nexitallyy/ProxyRules` |
-| `Extra_Crypto.list` | Proxies | 264 | `nexitallyy/ProxyRules` |
-| `Extra_AI.list` | AI（含 Codex、OpenRouter、Meta Muse、Cursor / Grok Bot） | 65 | `nexitallyy/ProxyRules`、个人维护 |
-| `Extra_Proxies.list` | Proxies（含 Disney+、Modal、Typeless） | 19 | `nexitallyy/ProxyRules`、`naiixi.com` |
-| `Extra_CN.list` | Direct（腾讯补充及中国列表） | 3951 | `naiixi.com`、`blackmatrix7` |
+| `JP.list` | `JP` | 14 | FANZA / DMM 及共享登录、支付、媒体域 |
+| `US.list` | `US` | 1 | 强锁美国的非 AI 站点（JavDB） |
+| `Direct_Custom.list` | `DIRECT` | 25 | 个人域名、国产 AI 直连（DeepSeek / Kimi / MiniMax 国内 / Qwen）、私密 DNS、检测与直连 IP |
+| `Direct_CN.list` | `DIRECT` | 3950 | 大体量国内与腾讯补充列表 |
+| `AI.list` | `AI`（走 `US`） | 120 | 全部海外 AI 服务（OpenAI / Codex、Anthropic / Claude、Google Gemini / Antigravity / 美区账号域名、Meta Muse / AI、Cursor / Grok Bot、xAI、Perplexity、OpenRouter、Hugging Face、Hermes / NousResearch、MiniMax 国际站等） |
+| `Proxies.list` | `Proxies` | 281 | Disney+、Modal、Typeless、Crypto 等通用海外补充 |
 
-初始快照完整保留缓存内容和文件内注释。原始来源的版权与许可归各自维护者；本仓库没有替原作者追加许可声明。
+*注：推荐匹配顺序为 `JP` → `US` → `Direct_Custom` → `AI` → 第三方基础规则 → `Proxies` → `Direct_CN` → `GEOIP,CN` → `FINAL`。*
 
-## 合并说明
-
-- `DisneyPlus.list` 已合入 `Extra_Proxies.list`。
-- `Extra_CN_2.list` 已合入 `Extra_CN.list`。
-- 原配置中的 9 条强制直连规则已迁入 `Custom_Direct.list`，Codex 和 OpenRouter 规则已迁入 `Extra_AI.list`。
-- 合并及维护过程中只删除同一文件内完全相同的规则，保留首次出现的位置；不同策略文件之间的重复项仍保留，用于维持原有优先级和兜底行为。
-
-## Surge 地址
-
-规则文件通过以下固定格式访问：
+## 仓库地址
 
 ```text
 https://raw.githubusercontent.com/want7up1/surge-rules/main/rules/<文件名>
 ```
 
-示例：
-
-```ini
-RULE-SET,https://raw.githubusercontent.com/want7up1/surge-rules/main/rules/Extra_AI.list,AI,"update-interval=86400"
-```
+（若配合 `vps-sub-hub` 部署在 `TXY-HK`，各客户端可改走国内直连中转地址 `/rules/<tier>/<id>.list?token=...`。）
 
 ## 校验
 
@@ -46,4 +33,6 @@ RULE-SET,https://raw.githubusercontent.com/want7up1/surge-rules/main/rules/Extra
 ./scripts/validate.sh
 ```
 
-校验内容包括文件完整性、有效规则数量、文件内重复规则、规则类型、字段格式，以及禁止在远程规则集中使用 `FINAL`/`MATCH`。
+校验内容：文件完整性、仅允许 5 种三端通用规则类型、域名格式（小写/无空格/无前导点）、CIDR 合法性与 IPv4/IPv6 版本匹配、IP 规则必须带 `no-resolve`、文件内与跨文件去重、禁止 `FINAL`/`MATCH`。
+
+*(历史备注：仓库初期曾来自个人 Surge 缓存规则集，现已按用途合并为 6 份三端通用列表并移除全部 `PROCESS-NAME` / `IP-ASN`。仓库名保持 `surge-rules` 不变以兼容既有链接。)*

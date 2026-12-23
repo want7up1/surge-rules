@@ -1,0 +1,32 @@
+# 个人域名
+DOMAIN-SUFFIX,want7up.cn
+DOMAIN-SUFFIX,want7up.me
+DOMAIN-SUFFIX,want7up.com
+
+# 国产 AI 直连
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,deepseeksvc.com
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,kimi.ai
+DOMAIN-SUFFIX,moonshot.cn
+DOMAIN-SUFFIX,minimax.chat
+DOMAIN-SUFFIX,minimax.cn
+DOMAIN-SUFFIX,minimaxi.com
+DOMAIN-SUFFIX,qwen.ai
+
+# 检测与私密 DNS
+DOMAIN-SUFFIX,ping0.cc
+DOMAIN-SUFFIX,kfzzxcx.com
+DOMAIN-SUFFIX,durable0762.com
+DOMAIN-SUFFIX,delirium9599.com
+DOMAIN-SUFFIX,wrecking7857.com
+DOMAIN-SUFFIX,carrousel6917.com
+DOMAIN-SUFFIX,simmering3378.com
+DOMAIN-SUFFIX,blasphemy4985.com
+DOMAIN-SUFFIX,destitute2725.com
+DOMAIN-SUFFIX,prolonged3729.com
+
+# 其他直连 IP 段
+IP-CIDR,87.83.109.0/24,no-resolve
+IP-CIDR,142.248.148.0/24,no-resolve
+IP-CIDR,209.248.34.0/24,no-resolve

@@ -36,7 +36,6 @@ DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-KEYWORD,openai
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
-IP-ASN,20473,no-resolve
 
 # Claude
 DOMAIN,cdn.usefathom.com
@@ -73,8 +72,6 @@ DOMAIN-SUFFIX,grok.com
 
 # Meta Muse
 DOMAIN-SUFFIX,muse.ai
-DOMAIN,hatch-api.meta.ai
-DOMAIN,hatch.metaaivm.com
 DOMAIN,genai-hatch-realtime.facebook.com
 
 # Cursor / Grok Bot
@@ -85,3 +82,71 @@ DOMAIN-SUFFIX,cursor-cdn.com
 
 # Personal AI routing
 DOMAIN-SUFFIX,openrouter.ai
+
+# Meta AI 补充（后缀覆盖）
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaivm.com
+
+# Google Antigravity / Gemini / 美区账号通用域名
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,jetski-webchannel.googleapis.com
+DOMAIN-SUFFIX,gemini-api-docs-mcp.dev
+DOMAIN-SUFFIX,gemini.google
+DOMAIN,aistudio.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN,play.googleapis.com
+DOMAIN,storage.googleapis.com
+DOMAIN,www.googleapis.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,google.com
+
+# OpenAI / Cursor / xAI / Copilot 补充
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,githubcopilot.com
+
+# Hugging Face / Hermes / CodexBar / MiniMax 国际站
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,nousresearch.com
+DOMAIN-SUFFIX,nousresearch.github.io
+DOMAIN-SUFFIX,models.dev
+DOMAIN-SUFFIX,minimax.io
+
+# 其他海外 AI 服务补全
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,cohere.ai
+DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,together.xyz
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,codeium.com
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,civitai.com
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,genspark.ai
+DOMAIN-SUFFIX,character.ai
+DOMAIN-SUFFIX,cerebras.ai
+DOMAIN-SUFFIX,luma.ai
+DOMAIN-SUFFIX,lumalabs.ai
+DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,krea.ai
+DOMAIN-SUFFIX,ideogram.ai
