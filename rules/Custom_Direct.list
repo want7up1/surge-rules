@@ -6,6 +6,3 @@ DOMAIN-SUFFIX,want7up.com
 # Typeless application and dependencies
 DOMAIN-SUFFIX,typeless.com
 DOMAIN-SUFFIX,typeless-static.com
-DOMAIN-SUFFIX,modal.com
-DOMAIN-SUFFIX,s3-accelerate.amazonaws.com
-DOMAIN-SUFFIX,r2.cloudflarestorage.com

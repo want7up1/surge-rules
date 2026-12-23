@@ -27,3 +27,6 @@ DOMAIN-SUFFIX,eu1.adobesign.com
 
 # RecognizeApp
 DOMAIN-SUFFIX,recognizeapp.com
+
+# Modal
+DOMAIN-SUFFIX,modal.com
