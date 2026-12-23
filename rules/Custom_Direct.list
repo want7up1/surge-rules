@@ -4,7 +4,6 @@ DOMAIN-SUFFIX,want7up.me
 DOMAIN-SUFFIX,want7up.com
 
 # Typeless application and dependencies
-PROCESS-NAME,"/Applications/Typeless.app/Contents/Frameworks/Typeless Helper.app/Contents/MacOS/Typeless Helper"
 DOMAIN-SUFFIX,typeless.com
 DOMAIN-SUFFIX,typeless-static.com
 DOMAIN-SUFFIX,modal.com

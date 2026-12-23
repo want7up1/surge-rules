@@ -44,14 +44,6 @@ DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudeusercontent.com
-PROCESS-NAME,Claude
-PROCESS-NAME,Claude Helper
-PROCESS-NAME,Claude Helper (GPU)
-PROCESS-NAME,Claude Helper (Plugin)
-PROCESS-NAME,Claude Helper (Renderer)
-PROCESS-NAME,claude
-PROCESS-NAME,Claude Code
-PROCESS-NAME,Claude Code Helper
 
 # BardAI
 DOMAIN,ai.google.dev
@@ -80,12 +72,16 @@ DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grok.com
 
 # Meta Muse
-PROCESS-NAME,/Applications/Muse.app/
 DOMAIN-SUFFIX,muse.ai
 DOMAIN,hatch-api.meta.ai
 DOMAIN,hatch.metaaivm.com
 DOMAIN,genai-hatch-realtime.facebook.com
 
+# Cursor / Grok Bot
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursorvm.com
+DOMAIN-SUFFIX,cursor-cdn.com
+
 # Personal AI routing
-PROCESS-NAME,/Applications/Codex.app/Contents/Resources/codex
 DOMAIN-SUFFIX,openrouter.ai

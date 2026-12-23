@@ -15,7 +15,7 @@ expected_files=(
   Extra_CN.list
 )
 
-allowed_types='^(DOMAIN|DOMAIN-SUFFIX|DOMAIN-KEYWORD|IP-CIDR|IP-CIDR6|IP-ASN|PROCESS-NAME)$'
+allowed_types='^(DOMAIN|DOMAIN-SUFFIX|DOMAIN-KEYWORD|IP-CIDR|IP-CIDR6|IP-ASN)$'
 
 for name in "${expected_files[@]}"; do
   file="$rules_dir/$name"

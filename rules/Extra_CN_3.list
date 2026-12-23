@@ -75,9 +75,6 @@ DOMAIN-SUFFIX,blasphemy4985.com
 DOMAIN-SUFFIX,destitute2725.com
 DOMAIN-SUFFIX,prolonged3729.com
 
-# Weixin App
-PROCESS-NAME,Weixin.exe
-
 # Others
 IP-CIDR,87.83.109.0/24,no-resolve
 IP-CIDR,142.248.148.0/24,no-resolve

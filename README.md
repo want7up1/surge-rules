@@ -6,12 +6,12 @@
 
 | 文件 | 策略用途 | 当前有效规则数 | 原始来源 |
 | --- | --- | ---: | --- |
-| `Custom_Direct.list` | 强制 Direct（个人域名及 Typeless） | 9 | 个人维护 |
+| `Custom_Direct.list` | 强制 Direct（个人域名及 Typeless） | 8 | 个人维护 |
 | `Custom_US.list` | 美国节点（JavDB，需在 Surge 配置中绑定美国策略或节点） | 1 | 个人维护 |
 | `Custom_JP.list` | 强制日本（FANZA 与相关服务） | 14 | 个人维护 |
-| `Extra_CN_3.list` | Direct | 14 | `nexitallyy/ProxyRules` |
-| `Extra_Crypto.list` | Proxies | 271 | `nexitallyy/ProxyRules` |
-| `Extra_AI.list` | AI（含 Codex、OpenRouter 和 Meta Muse） | 71 | `nexitallyy/ProxyRules`、个人维护 |
+| `Extra_CN_3.list` | Direct | 13 | `nexitallyy/ProxyRules` |
+| `Extra_Crypto.list` | Proxies | 264 | `nexitallyy/ProxyRules` |
+| `Extra_AI.list` | AI（含 Codex、OpenRouter、Meta Muse、Cursor / Grok Bot） | 65 | `nexitallyy/ProxyRules`、个人维护 |
 | `Extra_Proxies.list` | Proxies（含 Disney+） | 16 | `nexitallyy/ProxyRules`、`naiixi.com` |
 | `Extra_CN.list` | Direct（腾讯补充及中国列表） | 3951 | `naiixi.com`、`blackmatrix7` |
 
