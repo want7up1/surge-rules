@@ -31,6 +31,9 @@ DOMAIN-SUFFIX,modal.com
 DOMAIN-SUFFIX,typeless.com
 DOMAIN-SUFFIX,typeless-static.com
 
+# JavDB（原 US.list）
+DOMAIN-SUFFIX,javdb.com
+
 # Crypto（原 Extra_Crypto.list）
 DOMAIN-SUFFIX,bybit.eu
 DOMAIN,bybit.ada.support

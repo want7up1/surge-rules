@@ -12,7 +12,6 @@ from pathlib import Path
 rules_dir = Path(sys.argv[1])
 expected_files = [
     "JP.list",
-    "US.list",
     "Direct_Custom.list",
     "Direct_CN.list",
     "AI.list",
